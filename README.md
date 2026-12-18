@@ -5,6 +5,7 @@ My [Claude Code](https://code.claude.com) plugins, as a marketplace. In a termin
 ```bash
 claude plugin marketplace add adigourdi/claude-plugins
 claude plugin install reddit@adigourdi
+claude plugin install glow-pane@adigourdi
 ```
 
 Plugins install for all your projects.
@@ -25,6 +26,7 @@ New versions then arrive in the background and load at your next launch. To upda
 | Plugin | What it does |
 |--------|--------------|
 | [reddit](plugins/reddit) | Search Reddit and digest threads, read-only, through a local Chrome window. No API key or account. |
+| [glow-pane](plugins/glow-pane) | Click a markdown path in Claude Code to read it in a side pane, rendered by your own [glow](https://github.com/charmbracelet/glow). |
 
 ## License
 

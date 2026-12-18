@@ -9,6 +9,11 @@
       "name": "reddit",
       "source": "./plugins/reddit",
       "description": "Search Reddit and digest threads, read-only, through a local Chrome window. No API key or account."
+    },
+    {
+      "name": "glow-pane",
+      "source": "./plugins/glow-pane",
+      "description": "Click a markdown (.md) path in Claude Code to read it in a side pane, rendered by your own glow."
     }
   ]
 }

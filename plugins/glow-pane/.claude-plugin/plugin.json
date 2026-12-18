@@ -1,0 +1,19 @@
+{
+  "name": "glow-pane",
+  "description": "Click a markdown (.md) path in Claude Code to read it in a side pane, rendered by your own glow.",
+  "author": {
+    "name": "Abderrahim Digourdi"
+  },
+  "homepage": "https://github.com/adigourdi/claude-plugins/tree/main/plugins/glow-pane",
+  "repository": "https://github.com/adigourdi/claude-plugins",
+  "keywords": [
+    "mod",
+    "markdown",
+    "glow",
+    "viewer",
+    "preview",
+    "pane"
+  ],
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
